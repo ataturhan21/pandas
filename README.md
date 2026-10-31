@@ -1,3 +1,5 @@
+> **Personal fork:** This is Ata Turhan's fork of pandas. See [fork setup and upstream comparison](FORK_NOTES.md); project information below is maintained by the pandas community.
+
 <div align="center">
   <img src="https://pandas.pydata.org/static/img/pandas.svg"><br>
 </div>
